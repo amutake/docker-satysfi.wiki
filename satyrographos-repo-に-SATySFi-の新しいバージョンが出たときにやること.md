@@ -1,5 +1,8 @@
+1. `satysfi.0.0.5-83-g360d941` のような名前でブランチを切る
 1. ./Dockerfile, slim/Dockerfile, opam-slim/Dockerfile の SATySFi のバージョンを上げる
+    - opam-slim は2箇所あるので注意すること
     - このとき satyrographos のバージョンも一緒に上げるので satyrographos-repo の satyrographos パッケージに新しいバージョンが出ていないかチェックする
 1. README にあるイメージのバージョンを上げる
 1. publish する
     - リリース名がそのままイメージのタグ名になる
+    - `0.0.5-83-g360d941` のような名前にする
